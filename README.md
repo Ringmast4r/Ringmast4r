@@ -217,7 +217,7 @@ ringmast4r@github:~$ cat profile.txt
 
 <div align="center">
 
-### All 72 Public Repositories
+### All 73 Public Repositories
 
 | Repository | Description | Stars |
 |:-----------|:------------|:-----:|
@@ -247,8 +247,8 @@ ringmast4r@github:~$ cat profile.txt
 | [**radio-venezuela**](https://github.com/ringmast4r/radio-venezuela) | Military & Regime Communications Intelligence — 130+ HF f... | ![](https://img.shields.io/github/stars/ringmast4r/radio-venezuela?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**csv-merger**](https://github.com/ringmast4r/csv-merger) | Merge multiple CSV files into one mega CSV. Simple, fast,... | ![](https://img.shields.io/github/stars/ringmast4r/csv-merger?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**vecert-exposed**](https://github.com/ringmast4r/vecert-exposed) | OSINT investigation into VECERT Security Labs USA LLC — a... | ![](https://img.shields.io/github/stars/ringmast4r/vecert-exposed?style=flat-square&color=CC0000&label=%E2%98%85) |
-| [**FLOCK-CSV-EXAMINER**](https://github.com/ringmast4r/FLOCK-CSV-EXAMINER) | Drop wardriving CSVs and find Flock Safety cameras. Recur... | ![](https://img.shields.io/github/stars/ringmast4r/FLOCK-CSV-EXAMINER?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**The-Art-of-War-CLI**](https://github.com/ringmast4r/The-Art-of-War-CLI) | An interactive CLI app to read The Art of War with crimso... | ![](https://img.shields.io/github/stars/ringmast4r/The-Art-of-War-CLI?style=flat-square&color=CC0000&label=%E2%98%85) |
+| [**FLOCK-CSV-EXAMINER**](https://github.com/ringmast4r/FLOCK-CSV-EXAMINER) | Drop wardriving CSVs and find Flock Safety cameras. Recur... | ![](https://img.shields.io/github/stars/ringmast4r/FLOCK-CSV-EXAMINER?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**OSINT-VISUALIZER**](https://github.com/ringmast4r/OSINT-VISUALIZER) | Mock OSINT visualization tool demo with client-side searc... | ![](https://img.shields.io/github/stars/ringmast4r/OSINT-VISUALIZER?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**higole**](https://github.com/ringmast4r/higole) | Community support resource for Higole Gole 1 Pro 5.5" Ind... | ![](https://img.shields.io/github/stars/ringmast4r/higole?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**Albania-AI-Diella**](https://github.com/ringmast4r/Albania-AI-Diella) | Albania AI Diella OSINT archive: corruption arrests, Iran... | ![](https://img.shields.io/github/stars/ringmast4r/Albania-AI-Diella?style=flat-square&color=CC0000&label=%E2%98%85) |
@@ -277,18 +277,19 @@ ringmast4r@github:~$ cat profile.txt
 | [**LeakBaseCTI**](https://github.com/ringmast4r/LeakBaseCTI) | specialized investigative framework to investigate cases ... | ![](https://img.shields.io/github/stars/ringmast4r/LeakBaseCTI?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**Conky**](https://github.com/ringmast4r/Conky) | Collection of Conky configurations for Linux desktop widg... | ![](https://img.shields.io/github/stars/ringmast4r/Conky?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**CGPS**](https://github.com/ringmast4r/CGPS) | Experimental Arduino/C++ sketches for color displays, tit... | ![](https://img.shields.io/github/stars/ringmast4r/CGPS?style=flat-square&color=CC0000&label=%E2%98%85) |
+| [**Television**](https://github.com/ringmast4r/Television) | Three ways to make your own television, each one built an... | ![](https://img.shields.io/github/stars/ringmast4r/Television?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**kismet**](https://github.com/ringmast4r/kismet) | Github mirror of official Kismet repository | ![](https://img.shields.io/github/stars/ringmast4r/kismet?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**T5S3-4.7-e-paper-PRO**](https://github.com/ringmast4r/T5S3-4.7-e-paper-PRO) | UI written for the LilyGo-EPD47-S3 project | ![](https://img.shields.io/github/stars/ringmast4r/T5S3-4.7-e-paper-PRO?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**agent-city**](https://github.com/ringmast4r/agent-city) | Claude Code sessions drawn as an isometric city: projects... | ![](https://img.shields.io/github/stars/ringmast4r/agent-city?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**CommoditiesTracker**](https://github.com/ringmast4r/CommoditiesTracker) | Offline-first commodity price tracker in a single HTML fi... | ![](https://img.shields.io/github/stars/ringmast4r/CommoditiesTracker?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**Rainmeter**](https://github.com/ringmast4r/Rainmeter) | Collection of Rainmeter skins for Windows: live desktop w... | ![](https://img.shields.io/github/stars/ringmast4r/Rainmeter?style=flat-square&color=CC0000&label=%E2%98%85) |
-| [**Television**](https://github.com/ringmast4r/Television) | Three ways to make your own television, each one built an... | ![](https://img.shields.io/github/stars/ringmast4r/Television?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**chronas-frontend**](https://github.com/ringmast4r/chronas-frontend) | chronas-frontend v2 | ![](https://img.shields.io/github/stars/ringmast4r/chronas-frontend?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**ncric-alprs**](https://github.com/ringmast4r/ncric-alprs) | ALPRS (AstroMetrics) Automated AWS Infrastructure Deploym... | ![](https://img.shields.io/github/stars/ringmast4r/ncric-alprs?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**famelack-data**](https://github.com/ringmast4r/famelack-data) | The official public dataset for Famelack. | ![](https://img.shields.io/github/stars/ringmast4r/famelack-data?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**OCR-Master-Guide**](https://github.com/ringmast4r/OCR-Master-Guide) | Every OCR engine on Windows and Linux: Tesseract to VLMs,... | ![](https://img.shields.io/github/stars/ringmast4r/OCR-Master-Guide?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**viewer-website**](https://github.com/ringmast4r/viewer-website) | Professional artist website for VIEWER - Drum and Bass pr... | ![](https://img.shields.io/github/stars/ringmast4r/viewer-website?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**HTML-Viewers**](https://github.com/ringmast4r/HTML-Viewers) | Six single-file offline HTML viewers for PCAP, Markdown, ... | ![](https://img.shields.io/github/stars/ringmast4r/HTML-Viewers?style=flat-square&color=CC0000&label=%E2%98%85) |
+| [**hack-your-government**](https://github.com/ringmast4r/hack-your-government) | Every government bug bounty and vulnerability disclosure ... | ![](https://img.shields.io/github/stars/ringmast4r/hack-your-government?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**domain-picker**](https://github.com/ringmast4r/domain-picker) | Domain // Picker: a one-file worksheet for deciding which... | ![](https://img.shields.io/github/stars/ringmast4r/domain-picker?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**vpn-comparison**](https://github.com/ringmast4r/vpn-comparison) | strongSwan, WireGuard and OpenVPN side by side: which VPN... | ![](https://img.shields.io/github/stars/ringmast4r/vpn-comparison?style=flat-square&color=CC0000&label=%E2%98%85) |
 | [**dragonwilds-home-server**](https://github.com/ringmast4r/dragonwilds-home-server) | Your own RuneScape: Dragonwilds server at home, for frien... | ![](https://img.shields.io/github/stars/ringmast4r/dragonwilds-home-server?style=flat-square&color=CC0000&label=%E2%98%85) |
