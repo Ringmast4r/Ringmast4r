@@ -52,7 +52,6 @@ PICTURES = {
     "NAZIS": ("svg", "title.svg"),
     "Ad-Tech-Surveillance": ("svg", "banner-header"),
     "The-Art-of-War-CLI": ("readme", "artofwar"),
-    "PROJECT-159": ("live", "https://ringmast4r.github.io/PROJECT-159/"),
     "Ringmast4r-TV": ("readme", "og-image"),
     "Gods-Eye-Index": ("svg", "logo.svg"),
     "Library-of-Congress-Power-Search": ("local", G / "Library-of-Congress-Power-Search" / "capture.png"),
@@ -60,6 +59,7 @@ PICTURES = {
     "Rainmeter": ("local", G / "Rainmeter" / "screenshots" / "nwmodern-processes.png"),
     "Lively-Wallpapers": ("local", G / "Lively-Wallpapers" / "screenshots" / "networks-globe.gif"),
     "OCR-Master-Guide": ("local", G / "OCR-Master-Guide" / "OCR-Master-Guide.png"),
+    "domain-picker": ("readme", "demo.webp"),
 }
 # square logos and emblems are shown as a medallion, not inside a browser window
 # a headline for a tile with no picture and no command in its README (big word, small line)
@@ -75,6 +75,7 @@ BIG = {
     "HTML-Viewers": ("6", "offline viewers, one HTML file each"), "viewer-website": ("DnB", "artist site for VIEWER, Guanajuato"),
     "NotClaw": ("LOCAL", "Claude Code on our own rigs"), "Venezuela": ("2026", "US strikes on Venezuela"),
     "FED": ("925+", "intelligence entities, 179 countries"), "CommoditiesTracker": ("65+", "commodities in one HTML file"),
+    "Television": ("3", "ways to make your own television"),
 }
 EMBLEMS = {"OUI-Master-Database", "ODINT", "Gods-Eye-Index", "OCR-Master-Guide"}
 CTX = ssl.create_default_context()

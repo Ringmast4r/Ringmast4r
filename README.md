@@ -73,8 +73,8 @@ ringmast4r@github:~$ cat profile.txt
 
 <!-- ACTS:START -->
 <p align="center">
-<a href="https://github.com/Ringmast4r/crystal-vault"><img src="assets/tiles/crystal-vault.webp" width="49%" alt="Act 01: crystal-vault. Documenting Venezuela's surveillance infrastructure through their own open APIs. La Bóveda de Cristal - A vault made of glass."></a>
-<a href="https://github.com/Ringmast4r/FLOCK"><img src="assets/tiles/FLOCK.webp" width="49%" alt="Act 02: FLOCK. Surveillance camera network map - 336K+ cameras worldwide with inter-agency data sharing visualization"></a>
+<a href="https://github.com/Ringmast4r/FLOCK"><img src="assets/tiles/FLOCK.webp" width="49%" alt="Act 01: FLOCK. Surveillance camera network map - 336K+ cameras worldwide with inter-agency data sharing visualization"></a>
+<a href="https://github.com/Ringmast4r/crystal-vault"><img src="assets/tiles/crystal-vault.webp" width="49%" alt="Act 02: crystal-vault. Documenting Venezuela's surveillance infrastructure through their own open APIs. La Bóveda de Cristal - A vault made of glass."></a>
 </p>
 
 <p align="center">
@@ -84,12 +84,12 @@ ringmast4r@github:~$ cat profile.txt
 
 <p align="center">
 <a href="https://github.com/Ringmast4r/Tower-Hunter"><img src="assets/tiles/Tower-Hunter.webp" width="49%" alt="Act 05: Tower-Hunter. Cell tower logger and anomaly detector for Linux mobile devices. Monitors cellular connections, logs tower data with GPS, and detects suspicious activity."></a>
-<a href="https://github.com/Ringmast4r/Global-Data-Center-Map"><img src="assets/tiles/Global-Data-Center-Map.webp" width="49%" alt="Act 06: Global-Data-Center-Map. ATLAS (All The Locations of All Servers) -- 18,110 data centers across 116 countries and 4,181 operators. Interactive map and downloadable datasets in 12 formats."></a>
+<a href="https://github.com/Ringmast4r/Global-Data-Center-Map"><img src="assets/tiles/Global-Data-Center-Map.webp" width="49%" alt="Act 06: Global-Data-Center-Map. ATLAS (All The Locations of All Servers): 18,110 data centers, 4,180 operators, 152 countries and territories. An interactive map, and the dataset to download in 12 formats, free with credit."></a>
 </p>
 
 <p align="center">
 <a href="https://github.com/Ringmast4r/ODINT"><img src="assets/tiles/ODINT.webp" width="49%" alt="Act 07: ODINT. The Observatory for Digital Infrastructure & Network Transparency"></a>
-<a href="https://github.com/Ringmast4r/GNSS"><img src="assets/tiles/GNSS.webp" width="49%" alt="Act 08: GNSS. Real-time GPS satellite tracker - Educational visualization tool"></a>
+<a href="https://github.com/Ringmast4r/GNSS"><img src="assets/tiles/GNSS.webp" width="49%" alt="Act 08: GNSS. Which GPS satellites are over you right now: live sky plot, map, rises and sets, predicted DOP, and a USB GPS receiver read over Web Serial."></a>
 </p>
 
 <p align="center">
@@ -98,7 +98,7 @@ ringmast4r@github:~$ cat profile.txt
 </p>
 
 <p align="center">
-<a href="https://github.com/Ringmast4r/FED"><img src="assets/tiles/FED.webp" width="49%" alt="Act 11: FED. The Global Intelligence Rolodex: reference databases of 925+ intelligence entities across 179 countries and 3,500+ cultural centers used as cover."></a>
+<a href="https://github.com/Ringmast4r/FED"><img src="assets/tiles/FED.webp" width="49%" alt="Act 11: FED. The Global Intelligence Rolodex: 1,224 intelligence entities across 196 countries and regions, and 4,376 entries on cultural centres in 121 countries."></a>
 <a href="https://github.com/Ringmast4r/PathFinder"><img src="assets/tiles/PathFinder.webp" width="49%" alt="Act 12: PathFinder. PathFinder - Advanced path traversal and directory enumeration tool"></a>
 </p>
 
@@ -108,13 +108,13 @@ ringmast4r@github:~$ cat profile.txt
 </p>
 
 <p align="center">
-<a href="https://github.com/Ringmast4r/wardriving-converter"><img src="assets/tiles/wardriving-converter.webp" width="49%" alt="Act 15: wardriving-converter. Universal wardriving file converter - supports 12+ formats (WiGLE, Kismet, KML), cross-platform, batch processing"></a>
-<a href="https://github.com/Ringmast4r/WiGLE-Vault"><img src="assets/tiles/WiGLE-Vault.webp" width="49%" alt="Act 16: WiGLE-Vault. Download all your WiGLE wardriving data in one command. Simple Python tool for backing up your WiFi survey history."></a>
+<a href="https://github.com/Ringmast4r/WiGLE-Vault"><img src="assets/tiles/WiGLE-Vault.webp" width="49%" alt="Act 15: WiGLE-Vault. Download all your WiGLE wardriving data in one command. Simple Python tool for backing up your WiFi survey history."></a>
+<a href="https://github.com/Ringmast4r/Surveillance-Industry"><img src="assets/tiles/Surveillance-Industry.webp" width="49%" alt="Act 16: Surveillance-Industry. Country-by-country dossiers on the global surveillance industry, spyware vendors, state agencies and Palantir."></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Ringmast4r/Iran"><img src="assets/tiles/Iran.webp" width="49%" alt="Act 17: Iran. OSINT on Iranian government infrastructure & Hezbollah media networks - private IP leaks, VPN endpoints, embassy mapping, hosting analysis"></a>
-<a href="https://github.com/Ringmast4r/Surveillance-Industry"><img src="assets/tiles/Surveillance-Industry.webp" width="49%" alt="Act 18: Surveillance-Industry. Country-by-country dossiers on the global surveillance industry, spyware vendors, state agencies and Palantir."></a>
+<a href="https://github.com/Ringmast4r/wardriving-converter"><img src="assets/tiles/wardriving-converter.webp" width="49%" alt="Act 17: wardriving-converter. Universal wardriving file converter - supports 12+ formats (WiGLE, Kismet, KML), cross-platform, batch processing"></a>
+<a href="https://github.com/Ringmast4r/Iran"><img src="assets/tiles/Iran.webp" width="49%" alt="Act 18: Iran. OSINT on Iranian government infrastructure & Hezbollah media networks - private IP leaks, VPN endpoints, embassy mapping, hosting analysis"></a>
 </p>
 
 <p align="center">
@@ -123,87 +123,92 @@ ringmast4r@github:~$ cat profile.txt
 </p>
 
 <p align="center">
-<a href="https://github.com/Ringmast4r/NAZIS"><img src="assets/tiles/NAZIS.webp" width="49%" alt="Act 21: NAZIS. We're in the exposin' Nazis business. And cousin, business is a-boomin'."></a>
-<a href="https://github.com/Ringmast4r/csv-merger"><img src="assets/tiles/csv-merger.webp" width="49%" alt="Act 22: csv-merger. Merge multiple CSV files into one mega CSV. Simple, fast, offline. Handles huge files with smart header detection and batch processing."></a>
+<a href="https://github.com/Ringmast4r/Ad-Tech-Surveillance"><img src="assets/tiles/Ad-Tech-Surveillance.webp" width="49%" alt="Act 21: Ad-Tech-Surveillance. ADINT: a field guide to ad-tech surveillance. How advertising data (MAID, RTB bidstream, SDK location) becomes warrantless intelligence."></a>
+<a href="https://github.com/Ringmast4r/NAZIS"><img src="assets/tiles/NAZIS.webp" width="49%" alt="Act 22: NAZIS. We're in the exposin' Nazis business. And cousin, business is a-boomin'."></a>
 </p>
 
 <p align="center">
 <a href="https://github.com/Ringmast4r/radio-venezuela"><img src="assets/tiles/radio-venezuela.webp" width="49%" alt="Act 23: radio-venezuela. Military & Regime Communications Intelligence — 130+ HF frequencies, dead satellite, five-country spy pipeline"></a>
-<a href="https://github.com/Ringmast4r/vecert-exposed"><img src="assets/tiles/vecert-exposed.webp" width="49%" alt="Act 24: vecert-exposed. OSINT investigation into VECERT Security Labs USA LLC — a Florida LLC scraping cybercrime forums and selling data through an unauthenticated API"></a>
+<a href="https://github.com/Ringmast4r/csv-merger"><img src="assets/tiles/csv-merger.webp" width="49%" alt="Act 24: csv-merger. Merge multiple CSV files into one mega CSV. Simple, fast, offline. Handles huge files with smart header detection and batch processing."></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Ringmast4r/Ad-Tech-Surveillance"><img src="assets/tiles/Ad-Tech-Surveillance.webp" width="49%" alt="Act 25: Ad-Tech-Surveillance. ADINT: a field guide to ad-tech surveillance. How advertising data (MAID, RTB bidstream, SDK location) becomes warrantless intelligence."></a>
+<a href="https://github.com/Ringmast4r/vecert-exposed"><img src="assets/tiles/vecert-exposed.webp" width="49%" alt="Act 25: vecert-exposed. OSINT investigation into VECERT Security Labs USA LLC — a Florida LLC scraping cybercrime forums and selling data through an unauthenticated API"></a>
 <a href="https://github.com/Ringmast4r/FLOCK-CSV-EXAMINER"><img src="assets/tiles/FLOCK-CSV-EXAMINER.webp" width="49%" alt="Act 26: FLOCK-CSV-EXAMINER. Drop wardriving CSVs and find Flock Safety cameras. Recursive parsing, parallel processing, and an interactive map with clustered installation detection."></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Ringmast4r/higole"><img src="assets/tiles/higole.webp" width="49%" alt="Act 27: higole. Community support resource for Higole Gole 1 Pro 5.5 Industrial Tablet Mini PC. Hardware specs, Windows/Linux setup guides, WiFi drivers, temperature management, and compatibility documentation."></a>
-<a href="https://github.com/Ringmast4r/OSINT-VISUALIZER"><img src="assets/tiles/OSINT-VISUALIZER.webp" width="49%" alt="Act 28: OSINT-VISUALIZER. Mock OSINT visualization tool demo with client-side search functionality. Features interactive radial charts, source filtering, confidence metrics, and grouped result cards. Fully synthetic data for demonstration purposes."></a>
+<a href="https://github.com/Ringmast4r/The-Art-of-War-CLI"><img src="assets/tiles/The-Art-of-War-CLI.webp" width="49%" alt="Act 27: The-Art-of-War-CLI. An interactive CLI app to read The Art of War with crimson brushstroke theme and dynamic splash animations"></a>
+<a href="https://github.com/Ringmast4r/higole"><img src="assets/tiles/higole.webp" width="49%" alt="Act 28: higole. Community support resource for Higole Gole 1 Pro 5.5 Industrial Tablet Mini PC. Hardware specs, Windows/Linux setup guides, WiFi drivers, temperature management, and compatibility documentation."></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Ringmast4r/PROJECT-159"><img src="assets/tiles/PROJECT-159.webp" width="49%" alt="Act 29: PROJECT-159. Biblical encyclopedia with 159 books - cross-reference analysis tool"></a>
-<a href="https://github.com/Ringmast4r/The-Art-of-War-CLI"><img src="assets/tiles/The-Art-of-War-CLI.webp" width="49%" alt="Act 30: The-Art-of-War-CLI. An interactive CLI app to read The Art of War with crimson brushstroke theme and dynamic splash animations"></a>
+<a href="https://github.com/Ringmast4r/OSINT-VISUALIZER"><img src="assets/tiles/OSINT-VISUALIZER.webp" width="49%" alt="Act 29: OSINT-VISUALIZER. Mock OSINT visualization tool demo with client-side search functionality. Features interactive radial charts, source filtering, confidence metrics, and grouped result cards. Fully synthetic data for demonstration purposes."></a>
+<a href="https://github.com/Ringmast4r/Albania-AI-Diella"><img src="assets/tiles/Albania-AI-Diella.webp" width="49%" alt="Act 30: Albania-AI-Diella. Albania AI Diella OSINT archive: corruption arrests, Iranian cyberattacks, 1.5M+ citizen data leaks, 54k+ documents. Download:"></a>
 </p>
 
 <p align="center">
 <a href="https://github.com/Ringmast4r/Colombia"><img src="assets/tiles/Colombia.webp" width="49%" alt="Act 31: Colombia. OSINT intelligence on US-sanctioned Colombian President Gustavo Petro - infrastructure mapping, M-19 history, ArcGIS data dumps"></a>
-<a href="https://github.com/Ringmast4r/fallen-repos"><img src="assets/tiles/fallen-repos.webp" width="49%" alt="Act 32: fallen-repos. Preservation archive of GitHub repositories lost to DMCA, bans, deletions, and shadow bans"></a>
+<a href="https://github.com/Ringmast4r/Gods-Eye-Index"><img src="assets/tiles/Gods-Eye-Index.webp" width="49%" alt="Act 32: Gods-Eye-Index. Index of every God's Eye / World Monitor style live world-map intel dashboard on GitHub, with live stars and the feeds they share"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Ringmast4r/Albania-AI-Diella"><img src="assets/tiles/Albania-AI-Diella.webp" width="49%" alt="Act 33: Albania-AI-Diella. Albania AI Diella OSINT archive: corruption arrests, Iranian cyberattacks, 1.5M+ citizen data leaks, 54k+ documents. Download:"></a>
+<a href="https://github.com/Ringmast4r/fallen-repos"><img src="assets/tiles/fallen-repos.webp" width="49%" alt="Act 33: fallen-repos. Preservation archive of GitHub repositories lost to DMCA, bans, deletions, and shadow bans"></a>
 <a href="https://github.com/Ringmast4r/Venezuela"><img src="assets/tiles/Venezuela.webp" width="49%" alt="Act 34: Venezuela. Breaking-news landing page covering the January 2026 US strikes on Venezuela, with sourced updates. Static site on GitHub Pages."></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Ringmast4r/FRANKENSTEIN"><img src="assets/tiles/FRANKENSTEIN.webp" width="49%" alt="Act 35: FRANKENSTEIN. Dual-phenomenology site checker — DNS + HTTP/S probing, 50 workers, TLS cert analysis, retry pass"></a>
-<a href="https://github.com/Ringmast4r/Gods-Eye-Index"><img src="assets/tiles/Gods-Eye-Index.webp" width="49%" alt="Act 36: Gods-Eye-Index. Index of every God's Eye / World Monitor style live world-map intel dashboard on GitHub, with live stars and the feeds they share"></a>
+<a href="https://github.com/Ringmast4r/website-lists"><img src="assets/tiles/website-lists.webp" width="49%" alt="Act 35: website-lists. Categorized website and domain reference lists for OSINT research."></a>
+<a href="https://github.com/Ringmast4r/FRANKENSTEIN"><img src="assets/tiles/FRANKENSTEIN.webp" width="49%" alt="Act 36: FRANKENSTEIN. Dual-phenomenology site checker — DNS + HTTP/S probing, 50 workers, TLS cert analysis, retry pass"></a>
 </p>
 
 <p align="center">
 <a href="https://github.com/Ringmast4r/Ringmast4r-TV"><img src="assets/tiles/Ringmast4r-TV.webp" width="49%" alt="Act 37: Ringmast4r-TV. Run your own 24/7 cable TV station from your media library: themed channels, a Prevue-style guide, and a CRT-green web player. Built on ErsatzTV."></a>
-<a href="https://github.com/Ringmast4r/website-lists"><img src="assets/tiles/website-lists.webp" width="49%" alt="Act 38: website-lists. Categorized website and domain reference lists for OSINT research."></a>
+<a href="https://github.com/Ringmast4r/APTs"><img src="assets/tiles/APTs.webp" width="49%" alt="Act 38: APTs. Threat groups (APTs) from A to Z with every name they go by: one searchable list, a JSON file and a lookup tool, held against MITRE ATT&CK, the MISP galaxy and Microsoft's threat actor names."></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Ringmast4r/The-Holy-Bible"><img src="assets/tiles/The-Holy-Bible.webp" width="49%" alt="Act 39: The-Holy-Bible. Cross-reference analysis and visualization tools for the Bible, built on the Treasury of Scripture Knowledge: 344,799 verse references and 190,522 connections across 4 translations, with D3.js visualizers."></a>
-<a href="https://github.com/Ringmast4r/Library-of-Congress-Power-Search"><img src="assets/tiles/Library-of-Congress-Power-Search.webp" width="49%" alt="Act 40: Library-of-Congress-Power-Search. Desktop search tool for the Library of Congress digital collections, built for faster, more visual browsing than the default web interface. Not affiliated with the LoC."></a>
+<a href="https://github.com/Ringmast4r/Library-of-Congress-Power-Search"><img src="assets/tiles/Library-of-Congress-Power-Search.webp" width="49%" alt="Act 39: Library-of-Congress-Power-Search. Windows desktop search for the Library of Congress digital collections and Congress.gov: big pages, loc.gov's facets, every answer kept on disk, inside loc.gov's rate limits. Not affiliated with the LoC."></a>
+<a href="https://github.com/Ringmast4r/Lively-Wallpapers"><img src="assets/tiles/Lively-Wallpapers.webp" width="49%" alt="Act 40: Lively-Wallpapers. Live wallpapers for Lively Wallpaper on Windows: seven of our own, plain HTML and WebGL pages that run behind your desktop icons with their own settings, plus 85 community picks, each credited, with 57 kept here under their authors' own licences."></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Ringmast4r/APTs"><img src="assets/tiles/APTs.webp" width="49%" alt="Act 41: APTs. Adversary emulation reference database for advanced persistent threat research."></a>
-<a href="https://github.com/Ringmast4r/Router-Rader"><img src="assets/tiles/Router-Rader.webp" width="49%" alt="Act 42: Router-Rader. Network monitor for Xfinity routers: live connected-device list, RSSI signal strength, MAC vendor lookup (86K+ manufacturers), and online/offline tracking."></a>
+<a href="https://github.com/Ringmast4r/Router-Rader"><img src="assets/tiles/Router-Rader.webp" width="49%" alt="Act 41: Router-Rader. Network monitor for Xfinity routers: live connected-device list, RSSI signal strength, MAC vendor lookup (86K+ manufacturers), and online/offline tracking."></a>
+<a href="https://github.com/Ringmast4r/CGPS"><img src="assets/tiles/CGPS.webp" width="49%" alt="Act 42: CGPS. Experimental Arduino/C++ sketches for color displays, title output and RGB processing."></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Ringmast4r/CGPS"><img src="assets/tiles/CGPS.webp" width="49%" alt="Act 43: CGPS. Experimental Arduino/C++ sketches for color displays, title output and RGB processing."></a>
-<a href="https://github.com/Ringmast4r/Conky"><img src="assets/tiles/Conky.webp" width="49%" alt="Act 44: Conky. Collection of Conky configurations for Linux desktop widgets: system, weather, and network monitoring. Windows counterpart: Ringmast4r/Rainmeter"></a>
+<a href="https://github.com/Ringmast4r/Conky"><img src="assets/tiles/Conky.webp" width="49%" alt="Act 43: Conky. Collection of Conky configurations for Linux desktop widgets: system, weather, and network monitoring. Windows counterpart: Ringmast4r/Rainmeter"></a>
+<a href="https://github.com/Ringmast4r/NotClaw"><img src="assets/tiles/NotClaw.webp" width="49%" alt="Act 44: NotClaw. Private workspace: running Claude Code locally via claw-code + Ollama on our own rigs. Single-GPU safety, multi-GPU profile, Ollama env cheat-sheet, case studies."></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Ringmast4r/NotClaw"><img src="assets/tiles/NotClaw.webp" width="49%" alt="Act 45: NotClaw. Private workspace: running Claude Code locally via claw-code + Ollama on our own rigs. Single-GPU safety, multi-GPU profile, Ollama env cheat-sheet, case studies."></a>
-<a href="https://github.com/Ringmast4r/venezuela-vote-tracking-evidence"><img src="assets/tiles/venezuela-vote-tracking-evidence.webp" width="49%" alt="Act 46: venezuela-vote-tracking-evidence. Research | PHP | GraphQL — Retained Chamba Juvenil reporting source and PSUV schemas, with traceable analysis and SHA-256 verification."></a>
+<a href="https://github.com/Ringmast4r/venezuela-vote-tracking-evidence"><img src="assets/tiles/venezuela-vote-tracking-evidence.webp" width="49%" alt="Act 45: venezuela-vote-tracking-evidence. Research | PHP | GraphQL — Retained Chamba Juvenil reporting source and PSUV schemas, with traceable analysis and SHA-256 verification."></a>
+<a href="https://github.com/Ringmast4r/agent-city"><img src="assets/tiles/agent-city.webp" width="49%" alt="Act 46: agent-city. Claude Code sessions drawn as an isometric city: projects become districts, files become buildings, tool calls become citizens."></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Ringmast4r/agent-city"><img src="assets/tiles/agent-city.webp" width="49%" alt="Act 47: agent-city. Claude Code sessions drawn as an isometric city: projects become districts, files become buildings, tool calls become citizens."></a>
-<a href="https://github.com/Ringmast4r/CommoditiesTracker"><img src="assets/tiles/CommoditiesTracker.webp" width="49%" alt="Act 48: CommoditiesTracker. Offline-first commodity price tracker in a single HTML file. 65+ commodities across 8 categories with instant search and zero dependencies."></a>
+<a href="https://github.com/Ringmast4r/CommoditiesTracker"><img src="assets/tiles/CommoditiesTracker.webp" width="49%" alt="Act 47: CommoditiesTracker. Offline-first commodity price tracker in a single HTML file. 65+ commodities across 8 categories with instant search and zero dependencies."></a>
+<a href="https://github.com/Ringmast4r/Rainmeter"><img src="assets/tiles/Rainmeter.webp" width="49%" alt="Act 48: Rainmeter. Collection of Rainmeter skins for Windows: live desktop widgets for system, network, weather, and media. Linux counterpart: Ringmast4r/Conky"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Ringmast4r/Lively-Wallpapers"><img src="assets/tiles/Lively-Wallpapers.webp" width="49%" alt="Act 49: Lively-Wallpapers. Live wallpapers for Lively Wallpaper on Windows: seven of our own, plain HTML and WebGL pages that run behind your desktop icons with their own settings, plus 85 community picks, each credited, with 57 kept here under their authors' own licences."></a>
-<a href="https://github.com/Ringmast4r/Rainmeter"><img src="assets/tiles/Rainmeter.webp" width="49%" alt="Act 50: Rainmeter. Collection of Rainmeter skins for Windows: live desktop widgets for system, network, weather, and media. Linux counterpart: Ringmast4r/Conky"></a>
+<a href="https://github.com/Ringmast4r/Television"><img src="assets/tiles/Television.webp" width="49%" alt="Act 49: Television. Three ways to make your own television, each one built and running: every public channel in one player, your own 24/7 station, and that station on a real tube TV."></a>
+<a href="https://github.com/Ringmast4r/HTML-Viewers"><img src="assets/tiles/HTML-Viewers.webp" width="49%" alt="Act 50: HTML-Viewers. Six single-file offline HTML viewers for PCAP, Markdown, CSV, DOCX and XLSX. Double-click, drop a file in, read it. No server, no install, nothing uploaded."></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Ringmast4r/HTML-Viewers"><img src="assets/tiles/HTML-Viewers.webp" width="49%" alt="Act 51: HTML-Viewers. Six single-file offline HTML viewers for PCAP, Markdown, CSV, DOCX and XLSX. Double-click, drop a file in, read it. No server, no install, nothing uploaded."></a>
-<a href="https://github.com/Ringmast4r/OCR-Master-Guide"><img src="assets/tiles/OCR-Master-Guide.webp" width="49%" alt="Act 52: OCR-Master-Guide. Every OCR engine on Windows and Linux: Tesseract to VLMs, pairing recipes, bench scripts"></a>
+<a href="https://github.com/Ringmast4r/OCR-Master-Guide"><img src="assets/tiles/OCR-Master-Guide.webp" width="49%" alt="Act 51: OCR-Master-Guide. Every OCR engine on Windows and Linux: Tesseract to VLMs, pairing recipes, bench scripts"></a>
+<a href="https://github.com/Ringmast4r/viewer-website"><img src="assets/tiles/viewer-website.webp" width="49%" alt="Act 52: viewer-website. Professional artist website for VIEWER - Drum and Bass producer from Guanajuato, Mexico"></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Ringmast4r/viewer-website"><img src="assets/tiles/viewer-website.webp" width="49%" alt="Act 53: viewer-website. Professional artist website for VIEWER - Drum and Bass producer from Guanajuato, Mexico"></a>
+<a href="https://github.com/Ringmast4r/domain-picker"><img src="assets/tiles/domain-picker.webp" width="49%" alt="Act 53: domain-picker. Domain // Picker: a one-file worksheet for deciding which domains to buy. One name in front of every domain ending (the 422 a registrar sells, or all 1,435 TLDs in the IANA root), each marked available, taken or priced, then narrowed to a shortlist and exported."></a>
+<a href="https://github.com/Ringmast4r/dragonwilds-home-server"><img src="assets/tiles/dragonwilds-home-server.webp" width="49%" alt="Act 54: dragonwilds-home-server. Your own RuneScape: Dragonwilds server at home, for friends anywhere, without showing your home address: a tunnel to a small rented machine, a kill switch, updates when nobody is playing, a world converter for the Xbox app and a log book of who joined. Unofficial."></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Ringmast4r/vpn-comparison"><img src="assets/tiles/vpn-comparison.webp" width="49%" alt="Act 55: vpn-comparison. strongSwan, WireGuard and OpenVPN side by side: which VPN to use for which job, every claim linked to its source, and a lab that joins two networks all three ways on one Linux machine."></a>
 </p>
 <!-- ACTS:END -->
 

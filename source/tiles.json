@@ -1,5 +1,16 @@
 [
  {
+  "repo": "FLOCK",
+  "stars": 171,
+  "lang": "HTML",
+  "desc": "Surveillance camera network map - 336K+ cameras worldwide with inter-agency data sharing visualization",
+  "demo": true,
+  "kind": "window",
+  "media": "media/FLOCK.jpg",
+  "term": [],
+  "big": null
+ },
+ {
   "repo": "crystal-vault",
   "stars": 167,
   "lang": "HTML",
@@ -11,19 +22,8 @@
   "big": null
  },
  {
-  "repo": "FLOCK",
-  "stars": 165,
-  "lang": "HTML",
-  "desc": "Surveillance camera network map - 336K+ cameras worldwide with inter-agency data sharing visualization",
-  "demo": true,
-  "kind": "window",
-  "media": "media/FLOCK.jpg",
-  "term": [],
-  "big": null
- },
- {
   "repo": "OUI-Master-Database",
-  "stars": 151,
+  "stars": 156,
   "lang": "JavaScript",
   "desc": "MAC address manufacturer lookup database combining IEEE, Nmap, Wireshark and HDM Mac-Tracker, with downloadable formats and a browser lookup.",
   "demo": false,
@@ -34,7 +34,7 @@
  },
  {
   "repo": "DEATH_STAR",
-  "stars": 127,
+  "stars": 128,
   "lang": "Python",
   "desc": "Educational cybersecurity tool that visualizes network attacks on a 3D ASCII globe. Real-time firewall log analysis with IP geolocation, threat intelligence, and interactive terminal dashboard. 100% local and defensive.",
   "demo": false,
@@ -45,7 +45,7 @@
  },
  {
   "repo": "Tower-Hunter",
-  "stars": 99,
+  "stars": 103,
   "lang": "Python",
   "desc": "Cell tower logger and anomaly detector for Linux mobile devices. Monitors cellular connections, logs tower data with GPS, and detects suspicious activity.",
   "demo": false,
@@ -59,9 +59,9 @@
  },
  {
   "repo": "Global-Data-Center-Map",
-  "stars": 77,
-  "lang": "",
-  "desc": "ATLAS (All The Locations of All Servers) -- 18,110 data centers across 116 countries and 4,181 operators. Interactive map and downloadable datasets in 12 formats.",
+  "stars": 84,
+  "lang": "JavaScript",
+  "desc": "ATLAS (All The Locations of All Servers): 18,110 data centers, 4,180 operators, 152 countries and territories. An interactive map, and the dataset to download in 12 formats, free with credit.",
   "demo": true,
   "kind": "window",
   "media": "media/Global-Data-Center-Map.jpg",
@@ -70,7 +70,7 @@
  },
  {
   "repo": "ODINT",
-  "stars": 62,
+  "stars": 63,
   "lang": "",
   "desc": "The Observatory for Digital Infrastructure & Network Transparency",
   "demo": true,
@@ -81,9 +81,9 @@
  },
  {
   "repo": "GNSS",
-  "stars": 55,
+  "stars": 56,
   "lang": "JavaScript",
-  "desc": "Real-time GPS satellite tracker - Educational visualization tool",
+  "desc": "Which GPS satellites are over you right now: live sky plot, map, rises and sets, predicted DOP, and a USB GPS receiver read over Web Serial.",
   "demo": true,
   "kind": "window",
   "media": "media/GNSS.jpg",
@@ -103,7 +103,7 @@
  },
  {
   "repo": "MAC-SPOOFER",
-  "stars": 48,
+  "stars": 49,
   "lang": "Python",
   "desc": "Windows MAC address tool with a Sin City desktop, 58,972 offline OUI blocks, private and exact-vendor generation, verified adapter changes, recovery records, and native tray controls.",
   "demo": false,
@@ -114,13 +114,20 @@
  },
  {
   "repo": "FED",
-  "stars": 38,
-  "lang": "",
-  "desc": "The Global Intelligence Rolodex: reference databases of 925+ intelligence entities across 179 countries and 3,500+ cultural centers used as cover.",
+  "stars": 43,
+  "lang": "Python",
+  "desc": "The Global Intelligence Rolodex: 1,224 intelligence entities across 196 countries and regions, and 4,376 entries on cultural centres in 121 countries.",
   "demo": false,
   "kind": "headline",
   "media": "",
-  "term": [],
+  "term": [
+   "py -3.13 -B tools/list_stats.py --write       …",
+   "py -3.13 -B tools/readme/render_hero.py …",
+   "py -3.13 -B tools/readme/render_hero.py …",
+   "py -3.13 -B tools/readme/render_hero.py …",
+   "py -3.13 -B tools/readme/render_hero.py …",
+   "py -3.13 -B tools/readme/capture_tiles.py     …"
+  ],
   "big": [
    "925+",
    "intelligence entities, 179 countries"
@@ -128,7 +135,7 @@
  },
  {
   "repo": "PathFinder",
-  "stars": 38,
+  "stars": 39,
   "lang": "Go",
   "desc": "PathFinder - Advanced path traversal and directory enumeration tool",
   "demo": false,
@@ -139,7 +146,7 @@
  },
  {
   "repo": "surveillance-capabilities-map",
-  "stars": 27,
+  "stars": 30,
   "lang": "HTML",
   "desc": "Interactive map of US police surveillance capabilities",
   "demo": false,
@@ -150,7 +157,7 @@
  },
  {
   "repo": "Huginn-Muninn",
-  "stars": 25,
+  "stars": 27,
   "lang": "Python",
   "desc": "The ravens bring knowledge - Internet crowdsourced OSINT for device identification",
   "demo": false,
@@ -163,29 +170,44 @@
   ]
  },
  {
-  "repo": "wardriving-converter",
-  "stars": 21,
-  "lang": "Python",
-  "desc": "Universal wardriving file converter - supports 12+ formats (WiGLE, Kismet, KML), cross-platform, batch processing",
-  "demo": false,
-  "kind": "terminal",
-  "media": "",
-  "term": [
-   "chmod +x convert.sh",
-   "./convert.sh /path/to/folder"
-  ],
-  "big": null
- },
- {
   "repo": "WiGLE-Vault",
-  "stars": 21,
+  "stars": 23,
   "lang": "Python",
   "desc": "Download all your WiGLE wardriving data in one command. Simple Python tool for backing up your WiFi survey history.",
   "demo": false,
   "kind": "terminal",
   "media": "",
   "term": [
+   "git clone https://github.com/Ringmast4r/WiGLE- …",
+   "cd WiGLE-Vault",
+   "pip install -r requirements.txt",
    "python wigle_vault.py"
+  ],
+  "big": null
+ },
+ {
+  "repo": "Surveillance-Industry",
+  "stars": 22,
+  "lang": "",
+  "desc": "Country-by-country dossiers on the global surveillance industry, spyware vendors, state agencies and Palantir.",
+  "demo": false,
+  "kind": "window",
+  "media": "media/Surveillance-Industry.jpg",
+  "term": [],
+  "big": null
+ },
+ {
+  "repo": "wardriving-converter",
+  "stars": 22,
+  "lang": "Python",
+  "desc": "Universal wardriving file converter - supports 12+ formats (WiGLE, Kismet, KML), cross-platform, batch processing",
+  "demo": false,
+  "kind": "terminal",
+  "media": "",
+  "term": [
+   "git clone https://github.com/Ringmast4r/wardri …",
+   "cd wardriving-converter",
+   "python3 universal_wardrive_converter.py …"
   ],
   "big": null
  },
@@ -202,17 +224,6 @@
    "IRAN",
    "government infrastructure and media networks"
   ]
- },
- {
-  "repo": "Surveillance-Industry",
-  "stars": 20,
-  "lang": "",
-  "desc": "Country-by-country dossiers on the global surveillance industry, spyware vendors, state agencies and Palantir.",
-  "demo": false,
-  "kind": "window",
-  "media": "media/Surveillance-Industry.jpg",
-  "term": [],
-  "big": null
  },
  {
   "repo": "Cuba",
@@ -240,6 +251,17 @@
   "big": null
  },
  {
+  "repo": "Ad-Tech-Surveillance",
+  "stars": 18,
+  "lang": "",
+  "desc": "ADINT: a field guide to ad-tech surveillance. How advertising data (MAID, RTB bidstream, SDK location) becomes warrantless intelligence.",
+  "demo": false,
+  "kind": "window",
+  "media": "media/Ad-Tech-Surveillance.jpg",
+  "term": [],
+  "big": null
+ },
+ {
   "repo": "NAZIS",
   "stars": 17,
   "lang": "HTML",
@@ -251,25 +273,8 @@
   "big": null
  },
  {
-  "repo": "csv-merger",
-  "stars": 15,
-  "lang": "Python",
-  "desc": "Merge multiple CSV files into one mega CSV. Simple, fast, offline. Handles huge files with smart header detection and batch processing.",
-  "demo": false,
-  "kind": "headline",
-  "media": "",
-  "term": [
-   "chmod +x convert.sh",
-   "./convert.sh /path/to/csvs"
-  ],
-  "big": [
-   "N > 1",
-   "CSV files into one mega CSV"
-  ]
- },
- {
   "repo": "radio-venezuela",
-  "stars": 15,
+  "stars": 16,
   "lang": "HTML",
   "desc": "Military & Regime Communications Intelligence — 130+ HF frequencies, dead satellite, five-country spy pipeline",
   "demo": false,
@@ -279,6 +284,23 @@
   "big": [
    "130+",
    "HF frequencies"
+  ]
+ },
+ {
+  "repo": "csv-merger",
+  "stars": 15,
+  "lang": "Python",
+  "desc": "Merge multiple CSV files into one mega CSV. Simple, fast, offline. Handles huge files with smart header detection and batch processing.",
+  "demo": false,
+  "kind": "headline",
+  "media": "",
+  "term": [
+   "git clone https://github.com/Ringmast4r/csv-me …",
+   "cd csv-merger"
+  ],
+  "big": [
+   "N > 1",
+   "CSV files into one mega CSV"
   ]
  },
  {
@@ -296,17 +318,6 @@
   ]
  },
  {
-  "repo": "Ad-Tech-Surveillance",
-  "stars": 13,
-  "lang": "",
-  "desc": "ADINT: a field guide to ad-tech surveillance. How advertising data (MAID, RTB bidstream, SDK location) becomes warrantless intelligence.",
-  "demo": false,
-  "kind": "window",
-  "media": "media/Ad-Tech-Surveillance.jpg",
-  "term": [],
-  "big": null
- },
- {
   "repo": "FLOCK-CSV-EXAMINER",
   "stars": 13,
   "lang": "Python",
@@ -317,6 +328,17 @@
   "term": [
    "python server.py"
   ],
+  "big": null
+ },
+ {
+  "repo": "The-Art-of-War-CLI",
+  "stars": 13,
+  "lang": "JavaScript",
+  "desc": "An interactive CLI app to read The Art of War with crimson brushstroke theme and dynamic splash animations",
+  "demo": false,
+  "kind": "window",
+  "media": "media/The-Art-of-War-CLI.jpg",
+  "term": [],
   "big": null
  },
  {
@@ -348,25 +370,17 @@
   ]
  },
  {
-  "repo": "PROJECT-159",
-  "stars": 11,
+  "repo": "Albania-AI-Diella",
+  "stars": 10,
   "lang": "HTML",
-  "desc": "Biblical encyclopedia with 159 books - cross-reference analysis tool",
+  "desc": "Albania AI Diella OSINT archive: corruption arrests, Iranian cyberattacks, 1.5M+ citizen data leaks, 54k+ documents. Download:",
   "demo": false,
-  "kind": "window",
-  "media": "media/PROJECT-159.jpg",
-  "term": [],
-  "big": null
- },
- {
-  "repo": "The-Art-of-War-CLI",
-  "stars": 11,
-  "lang": "JavaScript",
-  "desc": "An interactive CLI app to read The Art of War with crimson brushstroke theme and dynamic splash animations",
-  "demo": false,
-  "kind": "window",
-  "media": "media/The-Art-of-War-CLI.jpg",
-  "term": [],
+  "kind": "terminal",
+  "media": "",
+  "term": [
+   "python scripts/verify-integrity.py",
+   "python scripts/manifest-builder.py"
+  ],
   "big": null
  },
  {
@@ -382,6 +396,17 @@
    "PETRO",
    "infrastructure mapping, M-19 history"
   ]
+ },
+ {
+  "repo": "Gods-Eye-Index",
+  "stars": 10,
+  "lang": "Python",
+  "desc": "Index of every God's Eye / World Monitor style live world-map intel dashboard on GitHub, with live stars and the feeds they share",
+  "demo": false,
+  "kind": "emblem",
+  "media": "media/Gods-Eye-Index.jpg",
+  "term": [],
+  "big": null
  },
  {
   "repo": "fallen-repos",
@@ -400,20 +425,6 @@
   ]
  },
  {
-  "repo": "Albania-AI-Diella",
-  "stars": 8,
-  "lang": "HTML",
-  "desc": "Albania AI Diella OSINT archive: corruption arrests, Iranian cyberattacks, 1.5M+ citizen data leaks, 54k+ documents. Download:",
-  "demo": false,
-  "kind": "terminal",
-  "media": "",
-  "term": [
-   "python scripts/verify-integrity.py",
-   "python scripts/manifest-builder.py"
-  ],
-  "big": null
- },
- {
   "repo": "Venezuela",
   "stars": 8,
   "lang": "HTML",
@@ -425,6 +436,20 @@
   "big": [
    "2026",
    "US strikes on Venezuela"
+  ]
+ },
+ {
+  "repo": "website-lists",
+  "stars": 8,
+  "lang": "",
+  "desc": "Categorized website and domain reference lists for OSINT research.",
+  "demo": false,
+  "kind": "headline",
+  "media": "",
+  "term": [],
+  "big": [
+   "LISTS",
+   "categorized domains for OSINT"
   ]
  },
  {
@@ -443,20 +468,9 @@
   "big": null
  },
  {
-  "repo": "Gods-Eye-Index",
-  "stars": 7,
-  "lang": "Python",
-  "desc": "Index of every God's Eye / World Monitor style live world-map intel dashboard on GitHub, with live stars and the feeds they share",
-  "demo": false,
-  "kind": "emblem",
-  "media": "media/Gods-Eye-Index.jpg",
-  "term": [],
-  "big": null
- },
- {
   "repo": "Ringmast4r-TV",
   "stars": 7,
-  "lang": "HTML",
+  "lang": "Python",
   "desc": "Run your own 24/7 cable TV station from your media library: themed channels, a Prevue-style guide, and a CRT-green web player. Built on ErsatzTV.",
   "demo": false,
   "kind": "window",
@@ -465,39 +479,28 @@
   "big": null
  },
  {
-  "repo": "website-lists",
-  "stars": 7,
-  "lang": "",
-  "desc": "Categorized website and domain reference lists for OSINT research.",
+  "repo": "APTs",
+  "stars": 5,
+  "lang": "Python",
+  "desc": "Threat groups (APTs) from A to Z with every name they go by: one searchable list, a JSON file and a lookup tool, held against MITRE ATT&CK, the MISP galaxy and Microsoft's threat actor names.",
   "demo": false,
   "kind": "headline",
   "media": "",
-  "term": [],
-  "big": [
-   "LISTS",
-   "categorized domains for OSINT"
-  ]
- },
- {
-  "repo": "The-Holy-Bible",
-  "stars": 6,
-  "lang": "JavaScript",
-  "desc": "Cross-reference analysis and visualization tools for the Bible, built on the Treasury of Scripture Knowledge: 344,799 verse references and 190,522 connections across 4 translations, with D3.js visualizers.",
-  "demo": false,
-  "kind": "terminal",
-  "media": "",
   "term": [
-   "cd \"DESKTOP APP\"",
-   "pip install -r requirements.txt",
-   "python visualizer_app.py"
+   "git clone https://github.com/Ringmast4r/APTs.g …",
+   "cd APTs",
+   "python tools/apt.py \"Fancy Bear\""
   ],
-  "big": null
+  "big": [
+   "APT",
+   "adversary emulation reference"
+  ]
  },
  {
   "repo": "Library-of-Congress-Power-Search",
   "stars": 5,
-  "lang": "JavaScript",
-  "desc": "Desktop search tool for the Library of Congress digital collections, built for faster, more visual browsing than the default web interface. Not affiliated with the LoC.",
+  "lang": "Python",
+  "desc": "Windows desktop search for the Library of Congress digital collections and Congress.gov: big pages, loc.gov's facets, every answer kept on disk, inside loc.gov's rate limits. Not affiliated with the LoC.",
   "demo": false,
   "kind": "window",
   "media": "media/Library-of-Congress-Power-Search.jpg",
@@ -505,18 +508,15 @@
   "big": null
  },
  {
-  "repo": "APTs",
-  "stars": 4,
-  "lang": "",
-  "desc": "Adversary emulation reference database for advanced persistent threat research.",
+  "repo": "Lively-Wallpapers",
+  "stars": 5,
+  "lang": "HTML",
+  "desc": "Live wallpapers for Lively Wallpaper on Windows: seven of our own, plain HTML and WebGL pages that run behind your desktop icons with their own settings, plus 85 community picks, each credited, with 57 kept here under their authors' own licences.",
   "demo": false,
-  "kind": "headline",
-  "media": "",
+  "kind": "window",
+  "media": "media/Lively-Wallpapers.jpg",
   "term": [],
-  "big": [
-   "APT",
-   "adversary emulation reference"
-  ]
+  "big": null
  },
  {
   "repo": "Router-Rader",
@@ -618,17 +618,6 @@
   ]
  },
  {
-  "repo": "Lively-Wallpapers",
-  "stars": 2,
-  "lang": "HTML",
-  "desc": "Live wallpapers for Lively Wallpaper on Windows: seven of our own, plain HTML and WebGL pages that run behind your desktop icons with their own settings, plus 85 community picks, each credited, with 57 kept here under their authors' own licences.",
-  "demo": false,
-  "kind": "window",
-  "media": "media/Lively-Wallpapers.jpg",
-  "term": [],
-  "big": null
- },
- {
   "repo": "Rainmeter",
   "stars": 2,
   "lang": "Lua",
@@ -638,6 +627,20 @@
   "media": "media/Rainmeter.jpg",
   "term": [],
   "big": null
+ },
+ {
+  "repo": "Television",
+  "stars": 2,
+  "lang": "Python",
+  "desc": "Three ways to make your own television, each one built and running: every public channel in one player, your own 24/7 station, and that station on a real tube TV.",
+  "demo": false,
+  "kind": "headline",
+  "media": "",
+  "term": [],
+  "big": [
+   "3",
+   "ways to make your own television"
+  ]
  },
  {
   "repo": "HTML-Viewers",
@@ -680,5 +683,45 @@
    "DnB",
    "artist site for VIEWER, Guanajuato"
   ]
+ },
+ {
+  "repo": "domain-picker",
+  "stars": 0,
+  "lang": "HTML",
+  "desc": "Domain // Picker: a one-file worksheet for deciding which domains to buy. One name in front of every domain ending (the 422 a registrar sells, or all 1,435 TLDs in the IANA root), each marked available, taken or priced, then narrowed to a shortlist and exported.",
+  "demo": false,
+  "kind": "window",
+  "media": "media/domain-picker.jpg",
+  "term": [],
+  "big": null
+ },
+ {
+  "repo": "dragonwilds-home-server",
+  "stars": 0,
+  "lang": "Python",
+  "desc": "Your own RuneScape: Dragonwilds server at home, for friends anywhere, without showing your home address: a tunnel to a small rented machine, a kill switch, updates when nobody is playing, a world converter for the Xbox app and a log book of who joined. Unofficial.",
+  "demo": false,
+  "kind": "terminal",
+  "media": "",
+  "term": [
+   "git clone https://github.com/Ringmast4r/dragon …",
+   "cd dragonwilds-home-server"
+  ],
+  "big": null
+ },
+ {
+  "repo": "vpn-comparison",
+  "stars": 0,
+  "lang": "HTML",
+  "desc": "strongSwan, WireGuard and OpenVPN side by side: which VPN to use for which job, every claim linked to its source, and a lab that joins two networks all three ways on one Linux machine.",
+  "demo": false,
+  "kind": "terminal",
+  "media": "",
+  "term": [
+   "git clone https://github.com/Ringmast4r/vpn-co …",
+   "cd vpn-comparison",
+   "sudo ./lab/lab.sh"
+  ],
+  "big": null
  }
 ]
